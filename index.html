@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memória Histórica: Ditadura Militar no Brasil (1964-1985)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #8B0000;
+            --dark-red: #5A0000;
+            --blood-red: #660000;
+            --rust-red: #A52A2A;
+            --black: #000000;
+            --charcoal: #1A1A1A;
+            --dark-gray: #2D2D2D;
+            --gray: #4A4A4A;
+            --light-gray: #E0E0E0;
+            --parchment: #F5F1E6;
+            --cream: #FAF8F0;
+            --gold: #B8860B;
+            --bronze: #CD7F32;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--cream);
+            color: var(--charcoal);
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Crimson Text', serif;
+            font-weight: 700;
+            color: var(--dark-red);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--charcoal) 0%, var(--dark-gray) 100%);
+            color: var(--parchment);
+            padding: 20px 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--blood-red);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo i {
+            color: var(--blood-red);
+            font-size: 2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-link {
+            color: var(--parchment);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            padding: 8px 15px;
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--blood-red);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .search-bar {
+            display: flex;
+            background: var(--parchment);
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .search-bar input {
+            border: none;
+            padding: 10px 15px;
+            width: 250px;
+            font-size: 1rem;
+            background: transparent;
+        }
+
+        .search-bar button {
+            background: var(--blood-red);
+            color: var(--parchment);
+            border: none;
+            padding: 0 18px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .search-bar button:hover {
+            background: var(--dark-red);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--parchment);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1584824486537-46f5c3c8c14f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--parchment);
+            padding: 120px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%238B0000' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+            color: var(--parchment);
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--blood-red);
+            color: var(--parchment);
+            padding: 14px 30px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+
+        .btn:hover {
+            background: transparent;
+            border-color: var(--blood-red);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(139, 0, 0, 0.3);
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            color: var(--dark-red);
+            position: relative;
+            padding-bottom: 20px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: var(--blood-red);
+        }
+
+        /* Timeline */
+        .timeline-container {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 4px;
+            background: var(--blood-red);
+            transform: translateX(-50%);
+            box-shadow: 0 0 10px rgba(139, 0, 0, 0.5);
+        }
+
+        .timeline-item {
+            padding: 20px 40px;
+            position: relative;
+            width: 50%;
+            margin-bottom: 60px;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.5s ease;
+        }
+
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+
+        .timeline-content {
+            background: var(--parchment);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+            border-left: 4px solid var(--blood-red);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--blood-red);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s ease;
+        }
+
+        .timeline-content:hover::before {
+            transform: scaleX(1);
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .timeline-date {
+            font-weight: 700;
+            color: var(--blood-red);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .timeline-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dark-gray);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            border-left: 4px solid var(--blood-red);
+            border-right: none;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            border-right: 4px solid var(--blood-red);
+            border-left: none;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background: var(--blood-red);
+            border: 4px solid var(--parchment);
+            border-radius: 50%;
+            top: 30px;
+            box-shadow: 0 0 0 4px var(--blood-red);
+            z-index: 1;
+        }
+
+        .timeline-item:nth-child(odd)::after {
+            right: -12px;
+        }
+
+        .timeline-item:nth-child(even)::after {
+            left: -12px;
+        }
+
+        .timeline-details {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+            margin-top: 15px;
+        }
+
+        .timeline-details.active {
+            max-height: 500px;
+        }
+
+        .timeline-details-content {
+            padding: 20px;
+            background: var(--cream);
+            border-radius: 6px;
+            border-left: 3px solid var(--bronze);
+        }
+
+        .detail-item {
+            margin-bottom: 15px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .detail-item i {
+            color: var(--bronze);
+            margin-top: 3px;
+        }
+
+        /* Characters Grid */
+        .characters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .character-card {
+            background: var(--parchment);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .character-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .character-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .character-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .character-card:hover .character-image {
+            transform: scale(1.05);
+        }
+
+        .character-info {
+            padding: 25px;
+        }
+
+        .character-name {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: var(--dark-red);
+        }
+
+        .character-role {
+            font-weight: 600;
+            color: var(--bronze);
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+
+        /* Media Gallery */
+        .media-tabs {
+            display: flex;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--light-gray);
+            justify-content: center;
+        }
+
+        .media-tab {
+            padding: 15px 30px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+            border-bottom: 3px solid transparent;
+            color: var(--gray);
+        }
+
+        .media-tab.active {
+            color: var(--blood-red);
+            border-bottom: 3px solid var(--blood-red);
+        }
+
+        .media-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .media-content.active {
+            display: block;
+        }
+
+        .images-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .image-item {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s;
+            opacity: 0;
+            transform: scale(0.9);
+        }
+
+        .image-item.visible {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .image-item:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .image-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .image-caption {
+            padding: 15px;
+            background: var(--parchment);
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .video-item {
+            background: var(--parchment);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+        }
+
+        .video-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .video-placeholder {
+            width: 100%;
+            height: 200px;
+            background: var(--dark-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--parchment);
+            font-size: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .video-placeholder::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, var(--blood-red) 0%, transparent 100%);
+            opacity: 0.7;
+        }
+
+        .video-info {
+            padding: 20px;
+        }
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .documents-list {
+            list-style: none;
+        }
+
+        .document-item {
+            background: var(--parchment);
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            transition: all 0.3s;
+        }
+
+        .document-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .document-icon {
+            font-size: 2.5rem;
+            color: var(--blood-red);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--charcoal) 0%, var(--dark-gray) 100%);
+            color: var(--parchment);
+            padding: 60px 0 30px;
+            border-top: 3px solid var(--blood-red);
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 30px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .footer-link {
+            color: var(--parchment);
+            text-decoration: none;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .footer-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--blood-red);
+            transition: width 0.3s ease;
+        }
+
+        .footer-link:hover::after {
+            width: 100%;
+        }
+
+        .copyright {
+            margin-top: 30px;
+            text-align: center;
+            color: var(--light-gray);
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-content {
+            background: var(--parchment);
+            border-radius: 10px;
+            max-width: 700px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            padding: 30px;
+            position: relative;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+            animation: fadeInUp 0.5s ease;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 1.8rem;
+            color: var(--gray);
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .close-modal:hover {
+            color: var(--blood-red);
+        }
+
+        .modal-title {
+            margin-bottom: 20px;
+            color: var(--dark-red);
+            border-bottom: 2px solid var(--blood-red);
+            padding-bottom: 10px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--charcoal);
+                padding: 20px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .timeline-container::before {
+                left: 31px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+
+            .timeline-item::after {
+                left: 21px !important;
+            }
+
+            .search-bar input {
+                width: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-monument"></i>
+                Memória Histórica
+            </div>
+            <nav class="nav-links">
+                <a href="#timeline" class="nav-link">Linha do Tempo</a>
+                <a href="#characters" class="nav-link">Personagens</a>
+                <a href="#media" class="nav-link">Acervo</a>
+                <a href="#about" class="nav-link">Sobre</a>
+            </nav>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Pesquisar...">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Ditadura Militar no Brasil (1964-1985)</h1>
+            <p>Um período marcante da história brasileira, caracterizado pela supressão de direitos democráticos, censura e resistência. Conheça os fatos, personagens e documentos deste capítulo fundamental.</p>
+            <a href="#timeline" class="btn">Explorar Linha do Tempo</a>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="section">
+        <div class="container">
+            <h2 class="section-title">Linha do Tempo Histórica</h2>
+            <div class="timeline-container">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date"><i class="fas fa-calendar-alt"></i> 31 de Março de 1964</div>
+                        <h3 class="timeline-title">Golpe Militar</h3>
+                        <p>As Forças Armadas derrubam o presidente João Goulart, iniciando o regime militar no Brasil.</p>
+                        <button class="btn view-details-btn" data-event="golpe">Ver Detalhes</button>
+                        <div class="timeline-details">
+                            <div class="timeline-details-content">
+                                <div class="detail-item">
+                                    <i class="fas fa-info-circle"></i>
+                                    <div>
+                                        <strong>Contexto:</strong> Crise política e econômica, medo do comunismo durante a Guerra Fria.
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <div>
+                                        <strong>Principais Atores:</strong> General Humberto Castelo Branco, Carlos Lacerda, Governador Magalhães Pinto.
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <div>
+                                        <strong>Consequências:</strong> Suspensão de direitos constitucionais, cassação de mandatos, perseguição política.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date"><i class="fas fa-calendar-alt"></i> 13 de Dezembro de 1968</div>
+                        <h3 class="timeline-title">AI-5 - Ato Institucional Nº 5</h3>
+                        <p>O Ato Institucional Nº 5 é decretado, marcando o período mais repressivo da ditadura.</p>
+                        <button class="btn view-details-btn" data-event="ai5">Ver Detalhes</button>
+                        <div class="timeline-details">
+                            <div class="timeline-details-content">
+                                <div class="detail-item">
+                                    <i class="fas fa-info-circle"></i>
+                                    <div>
+                                        <strong>Contexto:</strong> Crescimento da oposição, protestos estudantis, crise com o Congresso Nacional.
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-gavel"></i>
+                                    <div>
+                                        <strong>Principais Medidas:</strong> Fechamento do Congresso, suspensão de habeas corpus, censura prévia.
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <div>
+                                        <strong>Consequências:</strong> Aumento da repressão, tortura sistemática, exílio de opositores.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date"><i class="fas fa-calendar-alt"></i> 1974-1979</div>
+                        <h3 class="timeline-title">Distensão Política</h3>
+                        <p>Governo Geisel inicia processo de abertura política "lenta, gradual e segura".</p>
+                        <button class="btn view-details-btn" data-event="distensao">Ver Detalhes</button>
+                        <div class="timeline-details">
+                            <div class="timeline-details-content">
+                                <div class="detail-item">
+                                    <i class="fas fa-info-circle"></i>
+                                    <div>
+                                        <strong>Contexto:</strong> Pressão internacional, crise econômica, desgaste do regime.
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-user-tie"></i>
+                                    <div>
+                                        <strong>Principais Atores:</strong> Presidente Ernesto Geisel, General Golbery do Couto e Silva.
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-balance-scale"></i>
+                                    <div>
+                                        <strong>Medidas:</strong> Fim da censura prévia à imprensa, restabelecimento do habeas corpus, eleições mais livres.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date"><i class="fas fa-calendar-alt"></i> 1979</div>
+                        <h3 class="timeline-title">Lei da Anistia</h3>
+                        <p>É promulgada a Lei da Anistia, permitindo o retorno de exilados políticos.</p>
+                        <button class="btn view-details-btn" data-event="anistia">Ver Detalhes</button>
+                        <div class="timeline-details">
+                            <div class="timeline-details-content">
+                                <div class="detail-item">
+                                    <i class="fas fa-info-circle"></i>
+                                    <div>
+                                        <strong>Contexto:</strong> Pressão da sociedade civil, campanha pela anistia, transição para a democracia.
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-scale-balanced"></i>
+                                    <div>
+                                        <strong>Características:</strong> Anistia "ampla, geral e irrestrita", beneficia tanto perseguidos quanto torturadores.
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-flag"></i>
+                                    <div>
+                                        <strong>Retornados:</strong> Personalidades como Leonel Brizola, Luiz Carlos Prestes, Miguel Arraes.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date"><i class="fas fa-calendar-alt"></i> 15 de Janeiro de 1985</div>
+                        <h3 class="timeline-title">Eleição de Tancredo Neves</h3>
+                        <p>Tancredo Neves é eleito presidente pelo Colégio Eleitoral, marcando o fim do regime militar.</p>
+                        <button class="btn view-details-btn" data-event="tancredo">Ver Detalhes</button>
+                        <div class="timeline-details">
+                            <div class="timeline-details-content">
+                                <div class="detail-item">
+                                    <i class="fas fa-info-circle"></i>
+                                    <div>
+                                        <strong>Contexto:</strong> Movimento Diretas Já, pressão popular, fim do ciclo militar.
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-vote-yea"></i>
+                                    <div>
+                                        <strong>Eleição:</strong> Tancredo vence Paulo Maluf no Colégio Eleitoral, última eleição indireta.
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-history"></i>
+                                    <div>
+                                        <strong>Desfecho:</strong> Tancredo adoece antes da posse, assumindo o vice José Sarney.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section id="characters" class="section" style="background-color: var(--cream);">
+        <div class="container">
+            <h2 class="section-title">Principais Personagens</h2>
+            <div class="characters-grid">
+                <!-- Character 1 -->
+                <div class="character-card">
+                    <img src="CASTELINHO.jpg" alt="Castelo Branco" class="character-image">
+                    <div class="character-info">
+                        <h3 class="character-name">Humberto Castelo Branco</h3>
+                        <div class="character-role">1º Presidente Militar (1964-1967)</div>
+                        <p>Primeiro presidente do regime militar, implementou as primeiras medidas autoritárias e os Atos Institucionais.</p>
+                    </div>
+                </div>
+                
+                <!-- Character 2 -->
+                <div class="character-card">
+                    <img src="COSTA.jpg" alt="Costa e Silva" class="character-image">
+                    <div class="character-info">
+                        <h3 class="character-name">Artur da Costa e Silva</h3>
+                        <div class="character-role">2º Presidente Militar (1967-1969)</div>
+                        <p>Decretou o AI-5, iniciando o período mais repressivo da ditadura conhecido como "Anos de Chumbo".</p>
+                    </div>
+                </div>
+                
+                <!-- Character 3 -->
+                <div class="character-card">
+                    <img src="GEISEL.jpg" alt="Geisel" class="character-image">
+                    <div class="character-info">
+                        <h3 class="character-name">Ernesto Geisel</h3>
+                        <div class="character-role">4º Presidente Militar (1974-1979)</div>
+                        <p>Iniciou o processo de abertura política "lenta, gradual e segura", afrouxando a repressão.</p>
+                    </div>
+                </div>
+                
+                <!-- Character 4 -->
+                <div class="character-card">
+                    <img src="JOAO.webp" alt="Figueiredo" class="character-image">
+                    <div class="character-info">
+                        <h3 class="character-name">João Figueiredo</h3>
+                        <div class="character-role">5º Presidente Militar (1979-1985)</div>
+                        <p>Último presidente militar, completou a transição para a democracia e promulgou a Lei da Anistia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media" class="section">
+        <div class="container">
+            <h2 class="section-title">Acervo Histórico</h2>
+            
+            <div class="media-tabs">
+                <div class="media-tab active" data-tab="images">Imagens</div>
+                <div class="media-tab" data-tab="videos">Vídeos</div>
+                <div class="media-tab" data-tab="documents">Documentos</div>
+            </div>
+            
+            <!-- Images Tab -->
+            <div class="media-content active" id="images-content">
+                <div class="images-grid">
+                    <div class="image-item">
+                        <img src="manifestação.jpg" alt="Manifestação">
+                        <div class="image-caption">
+                            <h4>Manifestações de rua durante o regime militar</h4>
+                            <p>Estudantes e trabalhadores protestavam contra a ditadura e pela redemocratização.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="image-item">
+                        <img src="Jornais.jpg" alt="Censura">
+                        <div class="image-caption">
+                            <h4>Jornais censurados durante a ditadura</h4>
+                            <p>A imprensa sofria censura prévia, com matérias vetadas pelos órgãos de repressão.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="image-item">
+                        <img src="resitencia.jpg" alt="Resistência">
+                        <div class="image-caption">
+                            <h4>Grupos de resistência armada</h4>
+                            <p>Organizações como ALN e MR-8 combatiam o regime através da luta armada.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="image-item">
+                        <img src="direita.jpg" alt="Diretas Já">
+                        <div class="image-caption">
+                            <h4>Movimento Diretas Já (1984)</h4>
+                            <p>Maior movimento popular da história do Brasil, reuniu milhões em comícios pela redemocratização.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Videos Tab -->
+            <div class="media-content" id="videos-content">
+                <div class="videos-grid">
+                    <!-- Vídeo 1 - Documentário sobre o Golpe -->
+                    <div class="video-item">
+                        <div class="video-wrapper">
+                            <iframe 
+                                width="100%" 
+                                height="200" 
+                                src="https://www.youtube.com/embed/WDBJDC09UrM?si=bMkU-PKih1YczHSO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
+                                title="Documentário sobre o Golpe de 1964" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>O Golpe de 1964</h4>
+                            <p>Documentário sobre os eventos que levaram ao golpe militar e os primeiros anos do regime.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Vídeo 2 - Anos de Chumbo -->
+                    <div class="video-item">
+                        <div class="video-wrapper">
+                            <iframe 
+                                width="100%" 
+                                height="200" 
+                                src="https://www.youtube.com/embed/cjPYbdJLJ5c?si=icx9Rg1FbQ3hN-tU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
+                                title="Os Anos de Chumbo" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>Os Anos de Chumbo</h4>
+                            <p>Relatos sobre o período mais repressivo da ditadura, com depoimentos de sobreviventes.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Vídeo 3 - Abertura Política -->
+                    <div class="video-item">
+                        <div class="video-wrapper">
+                            <iframe 
+                                width="100%" 
+                                height="200" 
+                                src="https://www.youtube.com/embed/TKelh8mEiUU?si=B6NgYZqJr7HuXx7W" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
+                                title="Abertura Política" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>Abertura Política</h4>
+                            <p>O processo de redemocratização do Brasil e a transição para o governo civil.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Documents Tab -->
+            <div class="media-content" id="documents-content">
+                <ul class="documents-list">
+                    <li class="document-item">
+                        <div class="document-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div>
+                            <h4>Ato Institucional Nº 5</h4>
+                            <p>Documento completo do AI-5 que marcou o período mais repressivo da ditadura militar.</p>
+                            <a href="AI5-ato.pdf" class="btn" style="margin-top: 15px; padding: 8px 15px; display: inline-block;" download>
+                                <i class="fas fa-download"></i> Baixar PDF
+                            </a>
+                        </div>
+                    </li>
+                    
+                    <li class="document-item">
+                        <div class="document-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div>
+                            <h4>Lei da Anistia</h4>
+                            <p>Texto da Lei nº 6.683/79 que concedeu anistia política a perseguidos pelo regime.</p>
+                            <a href="lei-6683-28-agosto-1979-366522-normaatualizada-pl.doc" class="btn" style="margin-top: 15px; padding: 8px 15px; display: inline-block;" download>
+                                <i class="fas fa-download"></i> Baixar DOC
+                            </a>
+                        </div>
+                    </li>
+                    
+                    <li class="document-item">
+                        <div class="document-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div>
+                            <h4>Relatório da Comissão Nacional da Verdade</h4>
+                            <p>Documento final da CNV sobre violações de direitos humanos durante a ditadura.</p>
+                            <a href="volume_1_digital.pdf" class="btn" style="margin-top: 15px; padding: 8px 15px; display: inline-block;" download>
+                                <i class="fas fa-download"></i> Baixar PDF
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section" style="background-color: var(--cream);">
+        <div class="container">
+            <h2 class="section-title">Memória e Verdade</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p>Este portal foi desenvolvido com o objetivo de preservar a memória histórica do período da Ditadura Militar no Brasil (1964-1985). Através de uma linha do tempo interativa, galeria de personagens e acervo documental, buscamos oferecer uma visão abrangente e educativa sobre este importante capítulo da história brasileira.</p>
+                <p style="margin-top: 20px;">Nosso compromisso é com a verdade histórica e a preservação da memória como forma de fortalecer a democracia, os direitos humanos e garantir que as violações do passado não se repitam.</p>
+                <p style="margin-top: 20px; font-style: italic;">"Um povo que não conhece sua história está condenado a repeti-la." - Edmund Burke</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">
+                <i class="fas fa-monument"></i>
+                Memória Histórica
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Início</a>
+                <a href="#timeline" class="footer-link">Linha do Tempo</a>
+                <a href="#characters" class="footer-link">Personagens</a>
+                <a href="#media" class="footer-link">Acervo</a>
+                <a href="#about" class="footer-link">Sobre</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Memória Histórica Brasileira. Todos os direitos reservados.</p>
+                <p>Este site é dedicado à preservação da verdade histórica e à memória das vítimas da ditadura.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="event-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title" id="modal-event-title">Evento Histórico</h2>
+            <div id="modal-event-content">
+                <!-- Conteúdo será preenchido via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Media tabs functionality
+            const mediaTabs = document.querySelectorAll('.media-tab');
+            const mediaContents = document.querySelectorAll('.media-content');
+            
+            mediaTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const tabName = tab.getAttribute('data-tab');
+                    
+                    // Remove active class from all tabs and contents
+                    mediaTabs.forEach(t => t.classList.remove('active'));
+                    mediaContents.forEach(c => c.classList.remove('active'));
+                    
+                    // Add active class to clicked tab and corresponding content
+                    tab.classList.add('active');
+                    document.getElementById(`${tabName}-content`).classList.add('active');
+                });
+            });
+            
+            // Search functionality
+            const searchInput = document.getElementById('search-input');
+            const searchBtn = document.getElementById('search-btn');
+            
+            searchBtn.addEventListener('click', performSearch);
+            searchInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    performSearch();
+                }
+            });
+            
+            function performSearch() {
+                const searchTerm = searchInput.value.trim().toLowerCase();
+                if (searchTerm) {
+                    alert(`Buscando por: "${searchTerm}"\n\nEm um site completo, esta funcionalidade pesquisaria em todo o conteúdo histórico.`);
+                    // Em um site real, aqui implementaríamos a lógica de busca
+                }
+            }
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Mobile menu functionality
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const navLinks = document.querySelector('.nav-links');
+            
+            mobileMenuBtn.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+            
+            // Adjust navigation for mobile on resize
+            window.addEventListener('resize', () => {
+                if (window.innerWidth > 768) {
+                    navLinks.classList.remove('active');
+                }
+            });
+            
+            // Timeline details functionality
+            const viewDetailsBtns = document.querySelectorAll('.view-details-btn');
+            
+            viewDetailsBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const details = this.nextElementSibling;
+                    const isActive = details.classList.contains('active');
+                    
+                    // Close all other open details
+                    document.querySelectorAll('.timeline-details').forEach(d => {
+                        if (d !== details) {
+                            d.classList.remove('active');
+                        }
+                    });
+                    
+                    // Toggle current details
+                    if (!isActive) {
+                        details.classList.add('active');
+                        this.textContent = 'Ocultar Detalhes';
+                    } else {
+                        details.classList.remove('active');
+                        this.textContent = 'Ver Detalhes';
+                    }
+                });
+            });
+            
+            // Scroll animations
+            function checkVisibility() {
+                const timelineItems = document.querySelectorAll('.timeline-item');
+                const characterCards = document.querySelectorAll('.character-card');
+                const imageItems = document.querySelectorAll('.image-item');
+                
+                timelineItems.forEach(item => {
+                    if (isElementInViewport(item)) {
+                        item.classList.add('visible');
+                    }
+                });
+                
+                characterCards.forEach(card => {
+                    if (isElementInViewport(card)) {
+                        card.classList.add('visible');
+                    }
+                });
+                
+                imageItems.forEach(item => {
+                    if (isElementInViewport(item)) {
+                        item.classList.add('visible');
+                    }
+                });
+            }
+            
+            function isElementInViewport(el) {
+                const rect = el.getBoundingClientRect();
+                return (
+                    rect.top >= 0 &&
+                    rect.left >= 0 &&
+                    rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                    rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+                );
+            }
+            
+            // Check visibility on load and scroll
+            window.addEventListener('load', checkVisibility);
+            window.addEventListener('scroll', checkVisibility);
+            
+            // Modal functionality
+            const modal = document.getElementById('event-modal');
+            const closeModal = document.querySelector('.close-modal');
+            
+            // Close modal when clicking the X
+            closeModal.addEventListener('click', () => {
+                modal.style.display = 'none';
+            });
+            
+            // Close modal when clicking outside the content
+            window.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
